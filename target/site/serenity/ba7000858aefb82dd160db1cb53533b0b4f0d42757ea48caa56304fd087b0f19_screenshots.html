@@ -1,0 +1,345 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title>Screenshots</title>
+
+<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="57x57" href="apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="bootstrap-icons/bootstrap-icons.css">
+<!-- JQuery -->
+<script type="text/javascript" src="scripts/jquery-1.11.1.min.js"></script><!-- Required Stylesheets -->
+<link href="bootstrap-treeview/dist/bootstrap-treeview.min.css" rel="stylesheet">
+
+<!-- Required Javascript -->
+<script src="bootstrap-treeview/dist/bootstrap-treeview.min.js"></script><!-- DataTables -->
+<link type="text/css" href="datatables/1.13.1/datatables.min.css" rel="stylesheet" />
+<script type="text/javascript" src="datatables/1.13.1/datatables.min.js"></script>
+<script type="text/javascript" src="datatables/1.13.1/time-elapsed-dhms.js"></script>
+
+<link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<script src="bootstrap/js/bootstrap.min.js"></script>
+
+
+<script>
+    jQuery.fn.dataTable.ext.type.order['time-elapsed-dhms-pre'] = function(data) {
+
+        var matches = data.match(/^(\d+(?:\.\d+)?)\s*([a-z]+)/i);
+        var multipliers = {
+            ms: 1,
+            s: 1000,
+            m: 60000,
+            h: 3600000,
+            d: 86400000
+        };
+
+        if (matches) {
+            var multiplier = multipliers[matches[2].toLowerCase()];
+            return parseFloat(matches[1]) * multiplier;
+        } else {
+            return -1;
+        };
+    };
+</script>
+<link rel="stylesheet" href="css/core.css"/>
+<link rel="stylesheet" href="css/link.css"/>
+<link type="text/css" media="screen" href="css/screen.css" rel="Stylesheet"/>
+<!--CHART.JS-->
+<script src="chartjs/chart.js"></script>
+<script src="chartjs/chartjs-plugin-datalabels@2.0.0"></script>
+<script src="chartjs/patternomaly.min.js"></script>
+<script>
+    // Register the plugin to all charts:
+    Chart.register(ChartDataLabels);
+</script>
+<!-- Nivo Slider -->
+<link rel="stylesheet" href="nivo-slider/3.2/nivo-slider.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="nivo-slider/3.2/themes/default/default.css" type="text/css" media="screen" />
+<script src="nivo-slider/3.2/jquery.nivo.slider.pack.js" type="text/javascript"></script>
+
+    <script type="text/javascript">
+
+        function getUrlVars() {
+            var vars = {};
+            var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function (m, key, value) {
+                vars[key] = value;
+            });
+            return vars;
+        }
+
+        var screenshotIndex = getUrlVars()["screenshot"];
+
+        $(window).load(function () {
+            $('#slider').nivoSlider({
+                startSlide: screenshotIndex,
+                effect: 'fade',
+                animSpeed: 200,
+                manualAdvance: true
+            });
+        });
+
+        $(window).keydown(function(e) {
+            switch(e.which) {
+                case 37:
+                    $('a.nivo-prevNav').click();
+                    break;
+                case 39:
+                    $('a.nivo-nextNav').click();
+                    break;
+            }
+        });
+    </script>
+
+</head>
+
+<body>
+<div id="topheader">
+    <div id="topbanner">
+        <div id="logo"><a href="index.html"><img src="images/serenity-logo.png" border="0"/></a></div>
+        <div id="projectname-banner" style="float:right">
+            <span class="projectname">
+                <span class="projecttitle">Serenity BDD Report</span>
+                <span class="projectsubtitle"></span>
+            </span>
+        </div>
+    </div>
+</div>
+
+<div class="middlecontent">
+    <div id="contenttop">
+        <div class="middlebg">
+            <span class="breadcrumbs">
+                <a href="index.html">Home</a>
+                > <span class="truncate-40"><a
+                    href="36a82abb1f89a673156fe8293ad54067feec5370222e0ba042291008903f8f23.html">Sales Order Management In The Serenity Demo Platform</a></span>
+                > <span class="truncate-60"><a
+                    href="ba7000858aefb82dd160db1cb53533b0b4f0d42757ea48caa56304fd087b0f19.html">Successful creation of a basic order with one product </a></span>
+                > Screenshots
+            </span>
+        </div>
+        <div class="rightbg"></div>
+    </div>
+
+    <div class="clr"></div>
+
+    <!--/* starts second table*/-->
+<div>
+    <ul class="nav nav-tabs" role="tablist">
+        <li class="active">
+            <a href="#"><i class="bi bi-journal-check"></i> Overall Test Results</a>
+        </li>
+        <li >
+            <a href="capabilities.html"><i class="bi bi-journal-text"></i> Requirements</a>
+        </li>
+        <li >
+            <a href="576946480b52ad056d6f5bddf874399c83582ecf90963cc074a14c70580e7d9f.html"><i class="bi bi-chat-text"></i> Features</a>
+        </li>
+    </ul>
+    <span class="date-and-time"><a href="build-info.html"><i class="bi bi-info-circle"></i></a> Report generated 24-04-2026 07:35</span>
+    <br style="clear:left"/>
+</div>
+
+    <div class="clr"></div>
+
+
+    <div id="contentbody">
+        <div class="titlebar">
+            <div class="story-title">
+                <table class="outcome-header">
+                    <tr>
+                        <td>
+                            <div>
+                                <h3 class="discreet-story-header">
+                                    <i class="fs-2 bi bi-chat-left-quote large-icon"></i>
+                                    <span class="story-header-title">Sales Order Management In The Serenity Demo Platform </span>
+                                    <span class="badge tag-badge" style="">Feature</span>
+                                </h3>
+
+                                <div class="discreet-requirement-narrative-title">
+                                As a registered employee in the system<br />
+I want to register new orders<br />
+So that I can document the sales made to customers
+                                </div>
+                            </div>
+
+                        </td>
+                        <td valign="top" align="right">
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="34658a1663fcf042bd7acb3325affbe4e647c8acd84d0228be2f52e1381e61b9.html">10 To 30 Seconds
+                                        (Duration)
+                                </a>
+                                </span>
+                            </p>
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="6fe0671aeea9e76b6998ee682216d11c7748a4152740df0586f3c256ecb3f5da.html">Chrome
+                                </a>
+                                </span>
+                            </p>
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="f55cf301e8f51d63aebeb8bc8dbe880df940586e2a502c7a3e24c2b639523f8f.html">Windows
+                                </a>
+                                </span>
+                            </p>
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="0ed76be6f6f62391876cac6bd45eecb67add4684a6cfcc25291ca12cc1e4404c.html">Orders
+                                </a>
+                                </span>
+                            </p>
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="59736924e81ea98f655ac8eba7cd96079d8d80131e0c4360daf32a724d0b38a0.html">Chrome, Windows
+                                </a>
+                                </span>
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="story-title">
+                <table class="outcome-header">
+                    <tr>
+                        <td colspan="2" class="test-title-bar">
+                            <span class="outcome-icon"><a href='##beforetable'><i class='bi bi-check-circle-fill success-icon fa-2x' title='SUCCESS'></i></a></span>
+                            <span class="test-case-title">
+                                <span class="success-color">Successful creation of a basic order with one product
+                                    <span class="related-issue-title"></span>
+                                </span>
+                            </span>
+
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="clr"></div>
+
+
+    <div id="beforetable"></div>
+    <div id="contenttilttle">
+        <div class="slider-wrapper theme-default">
+            <div id="slider">
+                <img src="9e03f6df00f425850a25e9d1e61bccaa579e635c6489328e6de7d87f6ccd43a4.png" title=" Given the user opens the browser" width="0"/>
+                <img src="9e03f6df00f425850a25e9d1e61bccaa579e635c6489328e6de7d87f6ccd43a4.png" title=" User open browser task" width="0"/>
+                <img src="9e03f6df00f425850a25e9d1e61bccaa579e635c6489328e6de7d87f6ccd43a4.png" title=" user opens the browser at https://demo.serenity.is/" width="0"/>
+                <img src="9e03f6df00f425850a25e9d1e61bccaa579e635c6489328e6de7d87f6ccd43a4.png" title=" User open browser task (completed)" width="0"/>
+                <img src="9e03f6df00f425850a25e9d1e61bccaa579e635c6489328e6de7d87f6ccd43a4.png" title=" Given the user opens the browser (completed)" width="0"/>
+                <img src="916b6b23df01cc821cc85abd49b111f46ef8f66b4eee92695894c98578a4ba30.png" title=" When the user sends the credentials
+| user | password |
+| admin | serenity |" width="0"/>
+                <img src="916b6b23df01cc821cc85abd49b111f46ef8f66b4eee92695894c98578a4ba30.png" title=" User login task" width="0"/>
+                <img src="916b6b23df01cc821cc85abd49b111f46ef8f66b4eee92695894c98578a4ba30.png" title=" User type into field" width="0"/>
+                <img src="916b6b23df01cc821cc85abd49b111f46ef8f66b4eee92695894c98578a4ba30.png" title=" User type into field" width="0"/>
+                <img src="e48de901576e53215a081aa36a24959fc1b8ed1b1635a9b0f8ec0e1f28523124.png" title=" User type into field (completed)" width="0"/>
+                <img src="e48de901576e53215a081aa36a24959fc1b8ed1b1635a9b0f8ec0e1f28523124.png" title=" User tap on element" width="0"/>
+                <img src="409b88724b7fe2bdfe0d25e6a7b44b41ec62038128f2cb7bd7089de6bded9a30.png" title=" User tap on element (completed)" width="0"/>
+                <img src="409b88724b7fe2bdfe0d25e6a7b44b41ec62038128f2cb7bd7089de6bded9a30.png" title=" User login task (completed)" width="0"/>
+                <img src="5c2e186f816e55f5d3bb9172a4687170c18ef1fb27a1ed87a9889d9f36a06e83.png" title=" When the user sends the credentials
+| user | password |
+| admin | serenity | (completed)" width="0"/>
+                <img src="d26855acf35c0783a4f25d22268198f61676a246ac14da30870e3c94fe736e6e.png" title=" When the user navigates to the &quot;Orders&quot; section in the &quot;Northwind&quot; module" width="0"/>
+                <img src="d26855acf35c0783a4f25d22268198f61676a246ac14da30870e3c94fe736e6e.png" title=" User open orders section" width="0"/>
+                <img src="19536edb8be0708353fd627749d9ba28cc817c91bd843a915459dfc50a3a1096.png" title=" User tap on element" width="0"/>
+                <img src="d94f7bd7423a0cbc067906774837f05d88ba803fd59eaa7226007cc39e478ec3.png" title=" User tap on element (completed)" width="0"/>
+                <img src="1403b8742a61ceff2f82ab341f2682988d9b4ab86230778dbe403cdfd3a26c2e.png" title=" User tap on element" width="0"/>
+                <img src="8055744871d931a567545b98c7a4498bf9ada1d5b17783bbcd54e3a6833d7012.png" title=" User tap on element (completed)" width="0"/>
+                <img src="8055744871d931a567545b98c7a4498bf9ada1d5b17783bbcd54e3a6833d7012.png" title=" User open orders section (completed)" width="0"/>
+                <img src="b7a53ad0f235750a708e5dc303265d245e5635d0cc184c8d926c8b345f3e21e6.png" title=" When the user navigates to the &quot;Orders&quot; section in the &quot;Northwind&quot; module (completed)" width="0"/>
+                <img src="c1722d159e488082846a81efbe9b24044f476cca402350c0d4de19796891d081.png" title=" And creates a new order with the following main information:
+| Customer | Alfreds Futterkiste |
+| Order Date | current |
+| Employee | Laura Callahan |" width="0"/>
+                <img src="c1722d159e488082846a81efbe9b24044f476cca402350c0d4de19796891d081.png" title=" User register new order" width="0"/>
+                <img src="c1722d159e488082846a81efbe9b24044f476cca402350c0d4de19796891d081.png" title=" user clicks on bot&Atilde;&sup3;n de nueva orden" width="0"/>
+                <img src="c1722d159e488082846a81efbe9b24044f476cca402350c0d4de19796891d081.png" title=" user clicks on customer dropdown" width="0"/>
+                <img src="f213cf66de744326c806b00a713a47e1c92d16b73d303981efba2d2e00fdd3cf.png" title=" user clicks on customer dropdown (completed)" width="0"/>
+                <img src="f213cf66de744326c806b00a713a47e1c92d16b73d303981efba2d2e00fdd3cf.png" title=" user enters 'Alfreds Futterkiste' into customer search input" width="0"/>
+                <img src="e913ebf8e392f3df062520be6ef66ae42c8b4d082d6dc548ac8e432df60fecc9.png" title=" user enters 'Alfreds Futterkiste' into customer search input (completed)" width="0"/>
+                <img src="ceabee1729ec5ec994311beb50c3e92a7876241bc82e168ff4870428c3e74d55.png" title=" user clicks on customer option" width="0"/>
+                <img src="3c34e3970362b942f488ba54bdec01b0a95e1c4007e54718bd8a2fd3c022b5af.png" title=" user clicks on customer option (completed)" width="0"/>
+                <img src="3c34e3970362b942f488ba54bdec01b0a95e1c4007e54718bd8a2fd3c022b5af.png" title=" user clicks on order date input" width="0"/>
+                <img src="24823d9b576c372410f8c6585c5efbf4fc10078176058ddcb4b7b95a94a79af9.png" title=" user clicks on order date input (completed)" width="0"/>
+                <img src="24823d9b576c372410f8c6585c5efbf4fc10078176058ddcb4b7b95a94a79af9.png" title=" user clears field order date input" width="0"/>
+                <img src="5faaf6a03c8ff9f1a02593de8d59f419d7c5cde41b2ed1815de9792b8cbeebe0.png" title=" user clears field order date input (completed)" width="0"/>
+                <img src="5faaf6a03c8ff9f1a02593de8d59f419d7c5cde41b2ed1815de9792b8cbeebe0.png" title=" user clicks on date picker button" width="0"/>
+                <img src="e09ba52e72064a9d6cbf70af1e9ccaa54d23e97508c40c7e50ffb582f8ae56d1.png" title=" user clicks on date picker button (completed)" width="0"/>
+                <img src="e09ba52e72064a9d6cbf70af1e9ccaa54d23e97508c40c7e50ffb582f8ae56d1.png" title=" user clicks on bot&Atilde;&sup3;n hoy del datepicker" width="0"/>
+                <img src="869789e6714c625f481433e0b6067ccfcf62cf7f353db9aad303d073373220ce.png" title=" user clicks on bot&Atilde;&sup3;n hoy del datepicker (completed)" width="0"/>
+                <img src="869789e6714c625f481433e0b6067ccfcf62cf7f353db9aad303d073373220ce.png" title=" user clicks on employee dropdown" width="0"/>
+                <img src="1fc9444b46e32a7177964b2c788fbe86ed8b2fbdb7a19d4dfc95eed0b3bb9eb1.png" title=" user clicks on employee dropdown (completed)" width="0"/>
+                <img src="1fc9444b46e32a7177964b2c788fbe86ed8b2fbdb7a19d4dfc95eed0b3bb9eb1.png" title=" user enters 'Laura Callahan' into employee search input" width="0"/>
+                <img src="23df7aae7e981d1a95309cef46a9ef23f69d897de2a21ce6fa3e414452cd2b54.png" title=" user enters 'Laura Callahan' into employee search input (completed)" width="0"/>
+                <img src="385cbc807126e98970c150ea38dc262139052e8b2289acb72320de75fde182ad.png" title=" user clicks on employee option" width="0"/>
+                <img src="f44c5b78f70c903d306186c3efa22029dacc863da13eb50722394fa1f47d57ea.png" title=" user clicks on employee option (completed)" width="0"/>
+                <img src="f44c5b78f70c903d306186c3efa22029dacc863da13eb50722394fa1f47d57ea.png" title=" User register new order (completed)" width="0"/>
+                <img src="f44c5b78f70c903d306186c3efa22029dacc863da13eb50722394fa1f47d57ea.png" title=" And creates a new order with the following main information:
+| Customer | Alfreds Futterkiste |
+| Order Date | current |
+| Employee | Laura Callahan | (completed)" width="0"/>
+                <img src="7f1e42448eb66f1ecb06064a0c0bb894c1301fe2f928d2524070fd1148625ff4.png" title=" And adds the following product to the order details:
+| Product | Chai |
+| Quantity | 10 |
+| Price | 18 |" width="0"/>
+                <img src="7f1e42448eb66f1ecb06064a0c0bb894c1301fe2f928d2524070fd1148625ff4.png" title=" User include item in order task" width="0"/>
+                <img src="7f1e42448eb66f1ecb06064a0c0bb894c1301fe2f928d2524070fd1148625ff4.png" title=" User tap on element" width="0"/>
+                <img src="7f1e42448eb66f1ecb06064a0c0bb894c1301fe2f928d2524070fd1148625ff4.png" title=" User tap on element" width="0"/>
+                <img src="72a256bdac2a38305b6cf74247f2e4f4a3e5062d5373b30d35fefb0eed7aa422.png" title=" User tap on element (completed)" width="0"/>
+                <img src="72a256bdac2a38305b6cf74247f2e4f4a3e5062d5373b30d35fefb0eed7aa422.png" title=" User type into field" width="0"/>
+                <img src="742cf5d67d7cd3908105067e6112cd503cf7964e3d4de509b8938862b4331d21.png" title=" User type into field (completed)" width="0"/>
+                <img src="2862ac0e457cfcb948da699ef46e164eb9f8093b6f04a9c9f8f8cd789bcc272c.png" title=" User tap on element" width="0"/>
+                <img src="e11b4c041d62bdf30765bdfe44b804662a62700520899dd0eae901853a56fc90.png" title=" User tap on element (completed)" width="0"/>
+                <img src="e11b4c041d62bdf30765bdfe44b804662a62700520899dd0eae901853a56fc90.png" title=" User type into field" width="0"/>
+                <img src="c184a92a913c1ff386d966aea328b0b3755fbf87d2f62055437a85dab8e0da54.png" title=" User type into field (completed)" width="0"/>
+                <img src="c184a92a913c1ff386d966aea328b0b3755fbf87d2f62055437a85dab8e0da54.png" title=" User type into field" width="0"/>
+                <img src="5b70860d162cb971f05fec1fb322168bc0717f0ce12c85f662a76371d964171d.png" title=" User type into field (completed)" width="0"/>
+                <img src="5b70860d162cb971f05fec1fb322168bc0717f0ce12c85f662a76371d964171d.png" title=" User tap on element" width="0"/>
+                <img src="60cfef64b727055eab3f9decada3c9514cb1ed44a48cd83303c965b4f956f61b.png" title=" User tap on element (completed)" width="0"/>
+                <img src="60cfef64b727055eab3f9decada3c9514cb1ed44a48cd83303c965b4f956f61b.png" title=" User include item in order task (completed)" width="0"/>
+                <img src="60cfef64b727055eab3f9decada3c9514cb1ed44a48cd83303c965b4f956f61b.png" title=" And adds the following product to the order details:
+| Product | Chai |
+| Quantity | 10 |
+| Price | 18 | (completed)" width="0"/>
+                <img src="5b4353c68ed369e5afe94e46cd03c4b37b285c2ff4dcd66a4ee258a91f95bceb.png" title=" And saves the order record" width="0"/>
+                <img src="5b4353c68ed369e5afe94e46cd03c4b37b285c2ff4dcd66a4ee258a91f95bceb.png" title=" User confirm order creation" width="0"/>
+                <img src="5b4353c68ed369e5afe94e46cd03c4b37b285c2ff4dcd66a4ee258a91f95bceb.png" title=" User tap on element" width="0"/>
+                <img src="5e2d26bb148ecef820bd831ed0923e92b47224498c43e3df0249efe69de92e9e.png" title=" User tap on element (completed)" width="0"/>
+                <img src="50eb9f851e16b6b3a78182169511506457b2939954c0869acf27b5228ebce5ce.png" title=" User confirm order creation (completed)" width="0"/>
+                <img src="50eb9f851e16b6b3a78182169511506457b2939954c0869acf27b5228ebce5ce.png" title=" And saves the order record (completed)" width="0"/>
+                <img src="914cacda9415ac8e483eef480896312179710e9abfbb0a433fbd016a0b400339.png" title=" Then the system shall display that the order was successfully created" width="0"/>
+                <img src="914cacda9415ac8e483eef480896312179710e9abfbb0a433fbd016a0b400339.png" title=" Then order validation" width="0"/>
+
+                <img src="914cacda9415ac8e483eef480896312179710e9abfbb0a433fbd016a0b400339.png" title=" Then the system shall display that the order was successfully created (completed): <span class='success-color'>SUCCESS</span>" width="0"/>
+            </div>
+        </div>
+
+
+    </div>
+</div>
+<div id="beforefooter"></div>
+<div id="bottomfooter">
+    <span class="version">Serenity BDD version 4.0.12</span>
+</div>
+</body>
+</html>
